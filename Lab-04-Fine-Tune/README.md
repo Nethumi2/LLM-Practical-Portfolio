@@ -4,15 +4,6 @@
 
 This lab fine-tunes a small instruction-tuned language model, `Qwen/Qwen2.5-0.5B-Instruct`, with **LoRA** (PEFT) and TRL's **`SFTTrainer`**. The training data is a hand-written set of question-and-answer pairs about a made-up student shop called **Campus Essentials**. After training, the original model and the fine-tuned model are given the same questions, including questions that were not in the training data.
 
-## 2. Files in this folder
-
-| File | Description |
-|---|---|
-| `Lab4_LoRA_QLoRA_Finetuning.ipynb` | The notebook (code, explanations and saved outputs) |
-| `campus_essentials_train.jsonl` | The 48 training question-and-answer pairs |
-| `comparison_results.csv` | Original vs fine-tuned answers for the 12 test questions |
-| `README.md` | This file |
-
 ## 3. Setup
 
 - **Platform:** Google Colab, GPU: Tesla T4 (14.6 GiB memory, compute capability 7.5)
