@@ -1,4 +1,4 @@
-# PUSL3205 Lab 6: AI Agents with Tools, Memory and RAG
+# Lab Sheet 06: AI Agents with Tools, Memory and RAG
 
 ## Overview
 
@@ -10,7 +10,6 @@ This lab builds a local AI agent with Python, LangChain and Ollama. The agent ru
 | B | Short-term and long-term (SQLite) memory | Completed |
 | C | RAG over the university handbook (ChromaDB) | Completed |
 | D | Google Cloud setup (Calendar API, OAuth client) | Completed |
-| E | n8n workflow with Google Calendar tools | Not done (not required by the lecturer) |
 
 ## Environment
 
@@ -189,10 +188,6 @@ Completed in the Google Cloud Console with my own Google account:
 5. Added my own Gmail address as a test user (publishing status: Testing).
 
 **Security:** the Client ID, Client Secret and downloaded JSON file are kept outside the project folder (`D:\PUSL3205\lab6\google_secrets`) and are not included in this repository or report. The secret is hidden in all screenshots.
-
-## Part E: n8n and Google Calendar Tools
-
-Not completed. The lecturer said this part was not required. Part D prepares the credentials it would use.
 
 ## Troubleshooting
 
