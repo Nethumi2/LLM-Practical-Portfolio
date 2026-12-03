@@ -59,4 +59,4 @@ Our group prepared a presentation. We did not have enough time to present it in 
 - `group-activity/group-members.md` – group members and roles
 - `group-activity/activity-outcomes.md` – what the activity produced
 - `group-activity/discussion-summary.md` – discussion points
-- `screenshots/` – presentaion power point screenshots
+- `screenshots/` – power point presentation screenshots
