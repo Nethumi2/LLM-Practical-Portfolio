@@ -7,13 +7,12 @@
 
 ## Members
 
-| No. | Name | Student ID | Role in the group |
-|-----|------|------------|-------------------|
-| 1 | Nethumi [add surname] | [add ID] | [add role, e.g. Presenter / Prototype designer] |
-| 2 | [Member name] | [add ID] | [add role] |
-| 3 | [Member name] | [add ID] | [add role] |
-| 4 | [Member name] | [add ID] | [add role] |
-| 5 | [Member name] | [add ID] | [add role] |
+| No. | Name | Student ID |
+|-----|------|------------|
+| 1 | Nethumi Naotunna| 10967097 |
+| 2 | Gallage Silva | [10967115 | 
+| 3 | Vithanawasam Dewnith| 10967079 |
+
 
 ## How the group worked together
 
