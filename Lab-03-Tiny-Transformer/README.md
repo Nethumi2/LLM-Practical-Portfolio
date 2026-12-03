@@ -13,14 +13,6 @@ A small GPT-style (decoder-only) Transformer, built from scratch in PyTorch and 
 - Runs experiments on the number of layers, attention heads and epochs
 - Saves and reloads the model, and provides a Gradio chat window
 
-## Files
-
-| File | Description |
-|------|-------------|
-| `Lab3_Tiny_Transformer.ipynb` | The full notebook (all lab steps, outputs and discussion) |
-| `tiny_transformer_checkpoint/` | Saved model weights, config and tokenizer (created when the notebook runs) |
-| `README.md` | This file |
-
 ## Requirements
 
 - Python 3.10 or newer
