@@ -1,4 +1,4 @@
-# University AI Assistant (RAG)
+# Lab Sheet 05: University AI Assistant (RAG)
 
 A document-based question-answering app for university PDFs, built for **PUSL 3205 – Large Language Models and Generative AI, Lab Sheet 5**.
 
@@ -235,14 +235,6 @@ Stop the app before deleting files.
 - The table fixes in `ingest.py` are written for the NSBM Computing Awards Handbook layout and do not affect other PDFs.
 - Answers from Llama 3.2 3B can take 10 to 60 seconds on a laptop without a GPU.
 - The handbook states no explicit definition of "computer science", so the assistant says so.
-
-## Possible Improvements (Group Activity)
-
-- Hybrid retrieval (BM25 + vector search) with rank fusion
-- Section-based or parent-child chunking
-- Corrective RAG with a retrieval-quality checker
-- Knowledge graph of programmes, modules and prerequisites
-- Multilingual support (English, Sinhala, Tamil)
 
 ## Course
 
