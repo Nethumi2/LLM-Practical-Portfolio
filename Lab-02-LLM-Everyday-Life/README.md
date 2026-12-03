@@ -1,4 +1,4 @@
-# Lab 02 – LLMs in Everyday Life (Group Activity)
+# Lab Sheet 02: LLMs in Everyday Life (Group Activity)
 
 ## Overview
 
